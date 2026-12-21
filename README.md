@@ -119,11 +119,10 @@ Each record represents a named taxon, not an individual specimen. `preferIllustr
 
 ## Illustration and fact coverage
 
-| Coverage of the 49,451 bundled occurrence records |---:|
-|---|---:|---:|
-| Recognised English group name | 96.4% |
-| Representative artwork | 90.3% |
-| Educational fact | 91.2% |
+- Coverage of the 49,451 bundled occurrence records 
+- Recognised English group name - 96.4% 
+- Representative artwork - 90.3% 
+- Educational fact - 91.2% 
 
 These figures count occurrence records, not unique taxa, and describe bundled UK coverage only. Worldwide live records can have different classification completeness. Specific orders take priority over broad classifications where supported; broad land-plant classes alone do not justify a horsetail or ginkgo picture. Unrecognised or ambiguous records retain the recorded scientific name or general group without invented imagery.
 
