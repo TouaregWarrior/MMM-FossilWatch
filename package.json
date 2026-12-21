@@ -1,0 +1,23 @@
+{
+  "name": "mmm-fossilwatch",
+  "version": "1.0.0",
+  "description": "Discover recorded fossils near your location on MagicMirror²",
+  "author": "TouaregWarrior",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "fossils",
+    "paleontology",
+    "geology",
+    "science"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TouaregWarrior/MMM-FossilWatch.git"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
